@@ -17,7 +17,7 @@ It ships with its own **exploit server**, **access log**, and a **headless-Chrom
 ## Run it
 
 ```bash
-git clone <your-repo-url>
+git clone <repo_link>
 cd xss-lab
 chmod +x run.sh
 ./run.sh
