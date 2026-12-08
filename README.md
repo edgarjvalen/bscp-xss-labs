@@ -10,9 +10,9 @@ It ships with its own **exploit server**, **access log**, and a **headless-Chrom
 
 ## Screenshots
 
-![Labs home](<img width="1245" height="741" alt="image" src="https://github.com/user-attachments/assets/997367fd-8e5b-4a71-9d11-52c76e88d9be" />)
+![Labs home](https://github.com/user-attachments/assets/997367fd-8e5b-4a71-9d11-52c76e88d9be)
 
-![Exploit server](<img width="1248" height="945" alt="image" src="https://github.com/user-attachments/assets/edccae67-4a36-4795-9d7c-4e290980d210" />)
+![Exploit server](https://github.com/user-attachments/assets/edccae67-4a36-4795-9d7c-4e290980d210)
 
 ## Run it
 
